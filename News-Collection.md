@@ -20,7 +20,11 @@ News web crawler, can also be used to access Common Crawl
 
 ### [Google Custom Search API](https://developers.google.com/custom-search/v1/overview)
 
+* Limited to 100 free requests a day
+
 ### [Bing News Search API](https://www.microsoft.com/en-us/bing/apis/bing-news-search-api)
+
+* Limited to 1000 free requests a month
 
 ## News APIs
 
