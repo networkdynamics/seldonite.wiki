@@ -1,4 +1,4 @@
-News sources.
+Sources for news
 
 ## Web Crawlers
 
