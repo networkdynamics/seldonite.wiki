@@ -4,7 +4,8 @@ Sources for news
 
 ### [Common Crawl](https://commoncrawl.org/)
 
-Free and open web crawler
+* Free and open web crawler
+* Features [news-crawl](https://github.com/commoncrawl/news-crawl), a separate news index (last update unknown)
 
 ## Libraries
 
