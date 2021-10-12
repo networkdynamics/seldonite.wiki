@@ -1,4 +1,4 @@
-# News Collection
+News sources.
 
 ## Web Crawlers
 
