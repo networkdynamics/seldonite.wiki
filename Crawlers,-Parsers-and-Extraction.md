@@ -5,6 +5,7 @@
 
 * News web crawler, can also be used to access Common Crawl
 * Original paper [here](https://www.gipp.com/wp-content/papercite-data/pdf/hamborg2017.pdf)
+* Provides [heuristics](https://github.com/fhamborg/news-please/wiki/crawlers-and-heuristics#heuristics) for news classification from other web pages 
 
 ## Parsers
 
