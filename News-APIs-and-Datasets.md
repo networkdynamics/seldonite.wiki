@@ -1,10 +1,10 @@
 Sources for news
 
-## Web Crawlers
+## Datasets
 
 ### [Common Crawl](https://commoncrawl.org/)
 
-* Free and open web crawler
+* Free and open web crawler dataset
 * Features [news-crawl](https://github.com/commoncrawl/news-crawl), a separate news index (last update unknown)
 
 
