@@ -19,3 +19,15 @@
 
 * New project started by John Bumgarner, pseudo-maintainer of newspaper
 * Not yet released
+
+## Extraction
+
+### [cc-pyspark](https://github.com/commoncrawl/cc-pyspark)
+
+* Simple examples for Common Crawl extraction using PySpark
+* Includes examples for wordcount, domain counting
+
+### [cosr-back](https://github.com/commonsearch/cosr-back)
+
+* Backend of Common Search, a deprecated Common Crawl search engine
+* Includes html parser for PySpark
