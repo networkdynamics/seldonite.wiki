@@ -1,3 +1,3 @@
 - [[Home]]
-- [[Pipeline]]
+- [[Pipeline Overview]]
   - [[News Sources]]
