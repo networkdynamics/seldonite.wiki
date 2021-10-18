@@ -5,7 +5,13 @@ Sources for news
 ### [Common Crawl](https://commoncrawl.org/)
 
 * Free and open web crawler dataset
-* Features [news-crawl](https://github.com/commoncrawl/news-crawl), a separate news index (last update unknown)
+
+### [Common Crawl News Dataset](https://commoncrawl.org/2016/10/news-dataset-available/)
+
+* Crawler from Common Crawl focused on news crawling
+* Updates more frequently for breaking news
+* Uses Google News sitemap and RSS feeds so only new news is added, unless [issue 41](https://github.com/commoncrawl/news-crawl/issues/41) is resolved
+* Started in 2016, so presumably only news since 2016 is included
 
 
 ## Search Engines
