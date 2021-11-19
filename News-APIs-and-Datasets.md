@@ -5,6 +5,7 @@ Sources for news
 ### [Common Crawl](https://commoncrawl.org/)
 
 * Free and open web crawler dataset
+* Index of URLs available
 * Only representative sample of pages are included due to cost constraints
 
 ### [Common Crawl News Dataset](https://commoncrawl.org/2016/10/news-dataset-available/)
@@ -13,7 +14,7 @@ Sources for news
 * Updates more frequently for breaking news
 * Uses Google News sitemap and RSS feeds so only new news is added, unless [issue 41](https://github.com/commoncrawl/news-crawl/issues/41) is resolved
 * Started in 2016, so only news since 2016 is included
-* Unknown site coverage
+* Unknown site coverage, no index available
 * More information on this dataset can be found [here](https://dl.acm.org/doi/pdf/10.1145/3340531.3412762)
 
 ### [Gigaword Corpus](https://catalog.ldc.upenn.edu/LDC2011T07)
