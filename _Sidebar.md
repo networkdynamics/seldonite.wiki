@@ -2,3 +2,4 @@
 - [[Pipeline Overview]]
   - [[News APIs and Datasets]]
   - [[Crawlers, Parsers and Extraction]]
+  - [[Classifiers and Embedders]]
