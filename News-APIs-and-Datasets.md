@@ -27,8 +27,6 @@ Sources for news
 
 ### [POLUSA Dataset](https://dl.acm.org/doi/10.1145/3383583.3398567)
 
-### [Gigaword Dataset](https://catalog.ldc.upenn.edu/LDC2011T07)
-
 ## Search Engines
 
 ### [Google Custom Search API](https://developers.google.com/custom-search/v1/overview)
