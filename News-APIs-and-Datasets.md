@@ -23,6 +23,12 @@ Sources for news
 * English language sources from variety of countries: Agence France-Presse, Associated Press, Central News Agency of Taiwan, Los Angeles Times/Washington Post, Washington Post/Bloomberg, New York Times, Xinhua News Agency
 * Collected using mostly Newswire service
 
+### [Bloomberg Dataset](https://github.com/philipperemy/financial-news-dataset)
+
+### [POLUSA Dataset](https://dl.acm.org/doi/10.1145/3383583.3398567)
+
+### [Gigaword Dataset](https://catalog.ldc.upenn.edu/LDC2011T07)
+
 ## Search Engines
 
 ### [Google Custom Search API](https://developers.google.com/custom-search/v1/overview)
