@@ -25,7 +25,15 @@ Sources for news
 
 ### [Bloomberg Dataset](https://github.com/philipperemy/financial-news-dataset)
 
+* Longitudinal financial news dataset
+* Issued takedown notice on Github, still available on request from author
+* Initial paper [here](http://emnlp2014.org/papers/pdf/EMNLP2014148.pdf)
+
 ### [POLUSA Dataset](https://dl.acm.org/doi/10.1145/3383583.3398567)
+
+* Latitudinal political news dataset
+* Presented political news classifier
+* Full source available on request from me
 
 ## Search Engines
 
